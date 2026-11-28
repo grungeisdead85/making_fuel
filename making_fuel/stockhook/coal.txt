@@ -1,0 +1,109 @@
+Stockhook definitions for Making Fuel's coals.
+Goes in Making Fuel's mod folder as stockhook/coal.txt.
+
+Every coal of the coal host has a row of its own, each a part of the
+vanilla Coal row (PART_OF): a pile can take any mix of them, one alone, or
+all but one. The vanilla Coal row (shown as "Coal (all)") stays the wildcard
+and the switch for all of them: clicking it sets every part, and in each
+existing pile every part starts at that pile's Coal setting.
+
+Green coke, coke breeze and cinders are precursors, not coals (
+2026-11-02): rows of their own, outside Coal, which "Coal (all)" never sets.
+
+Stockhook's own coke, charcoal and refined coal rows are hidden here: the
+coal watcher replaces every builtin coal bar with these materials the moment
+it appears, so those rows would only ever stand empty. The one builtin coal
+bar left, the fuel menu key, is refined coal, and is never stored.
+
+Each is named twice. REFINISH_STEEL: is the copy of Stockhook built into
+Refinish Metal, whose rows every world with RM uses, the standalone
+Stockhook mod included. STOCKHOOK: is the standalone's own rows, read only
+in a world without RM. Hiding a row that is not loaded does nothing, so
+this file works whichever copy runs.
+
+[STOCKHOOK_HIDE:STOCKHOOK:COKE]
+[STOCKHOOK_HIDE:STOCKHOOK:CHARCOAL]
+[STOCKHOOK_HIDE:STOCKHOOK:REFINED_COAL]
+[STOCKHOOK_HIDE:REFINISH_STEEL:COKE]
+[STOCKHOOK_HIDE:REFINISH_STEEL:CHARCOAL]
+[STOCKHOOK_HIDE:REFINISH_STEEL:REFINED_COAL]
+
+The fuel menu key: a builtin refined coal bar that must never be hauled.
+
+[STOCKHOOK_ENTRY:FUEL_KEY]
+	[NEVER]
+	[ITEM:BAR]
+	[MATERIAL:COAL:NONE]
+
+The coals: parts of Coal.
+
+[STOCKHOOK_ENTRY:COAL]
+	[LABEL:Coal]
+	[CATEGORY:BARS_OTHER]
+	[CONTAINER:BIN]
+	[ITEM:BAR]
+	[MATERIAL:PLANT_MAT:MAKING_FUEL_COAL_HOST:COAL]
+	[PART_OF:BARS:COAL]
+
+[STOCKHOOK_ENTRY:COKE]
+	[LABEL:Coke]
+	[CATEGORY:BARS_OTHER]
+	[CONTAINER:BIN]
+	[ITEM:BAR]
+	[MATERIAL:PLANT_MAT:MAKING_FUEL_COAL_HOST:COKE]
+	[PART_OF:BARS:COAL]
+
+[STOCKHOOK_ENTRY:CHARCOAL]
+	[LABEL:Charcoal]
+	[CATEGORY:BARS_OTHER]
+	[CONTAINER:BIN]
+	[ITEM:BAR]
+	[MATERIAL:PLANT_MAT:MAKING_FUEL_COAL_HOST:CHARCOAL]
+	[PART_OF:BARS:COAL]
+
+[STOCKHOOK_ENTRY:BRIQUETTE_COKE]
+	[LABEL:Coke briquettes]
+	[CATEGORY:BARS_OTHER]
+	[CONTAINER:BIN]
+	[ITEM:BAR]
+	[MATERIAL:PLANT_MAT:MAKING_FUEL_COAL_HOST:BRIQUETTE_COKE]
+	[PART_OF:BARS:COAL]
+
+[STOCKHOOK_ENTRY:BRIQUETTE_CHARCOAL]
+	[LABEL:Charcoal briquettes]
+	[CATEGORY:BARS_OTHER]
+	[CONTAINER:BIN]
+	[ITEM:BAR]
+	[MATERIAL:PLANT_MAT:MAKING_FUEL_COAL_HOST:BRIQUETTE_CHARCOAL]
+	[PART_OF:BARS:COAL]
+
+[STOCKHOOK_ENTRY:BRIQUETTE_COAL]
+	[LABEL:Coal briquettes]
+	[CATEGORY:BARS_OTHER]
+	[CONTAINER:BIN]
+	[ITEM:BAR]
+	[MATERIAL:PLANT_MAT:MAKING_FUEL_COAL_HOST:BRIQUETTE_COAL]
+	[PART_OF:BARS:COAL]
+
+The precursors: rows of their own, not parts of Coal.
+
+[STOCKHOOK_ENTRY:GREEN_COKE]
+	[LABEL:Green coke]
+	[CATEGORY:BARS_OTHER]
+	[CONTAINER:BIN]
+	[ITEM:BAR]
+	[MATERIAL:PLANT_MAT:MAKING_FUEL_COAL_HOST:GREEN_COKE]
+
+[STOCKHOOK_ENTRY:BREEZE_COKE]
+	[LABEL:Coke breeze]
+	[CATEGORY:BARS_OTHER]
+	[CONTAINER:BIN]
+	[ITEM:BAR]
+	[MATERIAL:PLANT_MAT:MAKING_FUEL_COAL_HOST:BREEZE_COKE]
+
+[STOCKHOOK_ENTRY:CINDERS]
+	[LABEL:Cinders]
+	[CATEGORY:BARS_OTHER]
+	[CONTAINER:BIN]
+	[ITEM:BAR]
+	[MATERIAL:PLANT_MAT:MAKING_FUEL_COAL_HOST:CINDER]

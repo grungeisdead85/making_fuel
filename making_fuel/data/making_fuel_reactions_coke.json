@@ -1,0 +1,110 @@
+{
+  "module": {
+    "prefix": "MAKING_FUEL_", "name": "Making Fuel", "version": "1.0"
+  },
+  "categories": [
+    {
+      "key": "COKE", "name": "Make coke", "parent": ""
+    }
+  ],
+  "reactions": [
+    {
+      "key": "COKE_ANTHRACITE", "name": "make coke from anthracite",
+      "description": "Yield follows what goes in.",
+      "building": "SMELTER", "skill": "SMELT", "fuel": true, "fallback_template": null,
+      "permissions": {
+        "mode": "AUTO"
+      },
+      "reagents": [
+        {
+          "code": "coal", "type": "BOULDER", "quantity": 1, "mat_id": "MKGFUEL_ANTHRACITE"
+        }
+      ],
+      "products": [
+        {
+          "type": "BAR", "mat_token": "PLANT_MAT:MAKING_FUEL_COAL_HOST:COKE", "count": 0, "dimension": 150
+        },
+        {
+          "type": "BAR", "mat_token": "PLANT_MAT:MAKING_FUEL_COAL_HOST:GREEN_COKE", "count": 0, "dimension": 150
+        },
+        {
+          "type": "BAR", "mat_token": "PLANT_MAT:MAKING_FUEL_COAL_HOST:BREEZE_COKE", "count": 0, "dimension": 150
+        },
+        {
+          "type": "BAR_ASH", "count": 0, "dimension": 150
+        }
+      ]
+    },
+    {
+      "key": "COKE_JET", "name": "make coke from jet",
+      "description": "Yield follows what goes in.",
+      "building": "SMELTER", "skill": "SMELT", "fuel": true, "fallback_template": null,
+      "permissions": {
+        "mode": "AUTO"
+      },
+      "reagents": [
+        {
+          "code": "coal", "type": "BOULDER", "quantity": 1, "mat_id": "JET"
+        }
+      ],
+      "products": [
+        {
+          "type": "BAR", "mat_token": "PLANT_MAT:MAKING_FUEL_COAL_HOST:COKE", "count": 0, "dimension": 150
+        },
+        {
+          "type": "BAR", "mat_token": "PLANT_MAT:MAKING_FUEL_COAL_HOST:GREEN_COKE", "count": 0, "dimension": 150
+        },
+        {
+          "type": "BAR", "mat_token": "PLANT_MAT:MAKING_FUEL_COAL_HOST:BREEZE_COKE", "count": 0, "dimension": 150
+        },
+        {
+          "type": "BAR_ASH", "count": 0, "dimension": 150
+        }
+      ]
+    },
+    {
+      "key": "COKE_PITCH_COAL", "name": "make coke from bitumen",
+      "description": "One bitumen boulder makes three coke and two coke breeze.",
+      "building": "SMELTER", "skill": "SMELT", "fuel": true, "fallback_template": null,
+      "permissions": {
+        "mode": "AUTO"
+      },
+      "reagents": [
+        {
+          "code": "pitch", "type": "BOULDER_ANY", "quantity": 1,
+          "mat_id": "MKGFUEL_BITUMEN"
+        }
+      ],
+      "products": [
+        {
+          "type": "BAR", "mat_token": "PLANT_MAT:MAKING_FUEL_COAL_HOST:COKE", "count": 3, "dimension": 150
+        },
+        {
+          "type": "BAR", "mat_token": "PLANT_MAT:MAKING_FUEL_COAL_HOST:BREEZE_COKE", "count": 2, "dimension": 150
+        }
+      ]
+    },
+    {
+      "key": "COKE_GREEN_COKE", "name": "make coke from green coke",
+      "description": "One green coke makes three coke and four coke breeze.",
+      "building": "SMELTER", "skill": "SMELT", "fuel": true, "fallback_template": null,
+      "permissions": {
+        "mode": "AUTO"
+      },
+      "reagents": [
+        {
+          "code": "green_coke", "type": "BAR_ANY", "quantity": 150,
+          "reaction_class": "GREEN_COKE", "reads": "green coke"
+        }
+      ],
+      "products": [
+        {
+          "type": "BAR", "mat_token": "PLANT_MAT:MAKING_FUEL_COAL_HOST:COKE", "count": 3, "dimension": 150
+        },
+        {
+          "type": "BAR", "mat_token": "PLANT_MAT:MAKING_FUEL_COAL_HOST:BREEZE_COKE", "count": 4, "dimension": 150
+        }
+      ]
+    }
+  ]
+}

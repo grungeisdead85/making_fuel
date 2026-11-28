@@ -1,0 +1,74 @@
+Stockhook definitions for Making Fuel's wood tools.
+Goes in Making Fuel's mod folder as stockhook/tools.txt.
+
+KINDS AS ITEM TYPES. Branches, kindling and tinder are tools, so DF lists
+them all under the one Tools entry. Here each gets a row of its own beside
+Tools in Finished goods: type, as a part of Tools (shown as "Tools (all)").
+Their material is chosen in the pile's ordinary material lists, as for any
+tool: VANILLA_ITEM asks DF's own check with Tools treated as on, so a pile
+with Kindling and Wood on takes kindling of every wood, and one with
+Kindling on and only some woods takes only those.
+
+THE FUEL WOOD TWIN. Kindling and tinder are made of a hidden twin of their
+tree's wood (making-fuel-tinder-mat.lua), which DF would never file. The
+alias below has every twin file as its own tree's WOOD for the length of
+each stockpile check, so oak kindling is kindling of oak to every pile.
+
+[STOCKHOOK_ALIAS_PLANT:MAKING_FUEL_FUELWOOD:WOOD]
+
+[STOCKHOOK_ENTRY:BRANCHES]
+	[LABEL:Branches]
+	[CATEGORY:GOODS_TYPE]
+	[CONTAINER:BIN]
+	[ITEM:TOOL:MAKING_FUEL_BRANCH]
+	[PART_OF:FINISHED_GOODS_TYPE:TOOL]
+	[VANILLA_ITEM]
+
+[STOCKHOOK_ENTRY:KINDLING]
+	[LABEL:Kindling]
+	[CATEGORY:GOODS_TYPE]
+	[CONTAINER:BIN]
+	[ITEM:TOOL:MAKING_FUEL_KINDLING]
+	[PART_OF:FINISHED_GOODS_TYPE:TOOL]
+	[VANILLA_ITEM]
+
+[STOCKHOOK_ENTRY:TINDER]
+	[LABEL:Tinder]
+	[CATEGORY:GOODS_TYPE]
+	[CONTAINER:BIN]
+	[ITEM:TOOL:MAKING_FUEL_TINDER]
+	[PART_OF:FINISHED_GOODS_TYPE:TOOL]
+	[VANILLA_ITEM]
+
+STRAW. Fresh and dried straw are two tool kinds that DF names alike
+("bales"), so they are named here rather than left to Stockhook's generated
+rows, which could only tell them apart by tool id.
+
+[STOCKHOOK_ENTRY:STRAW]
+	[LABEL:Straw bales]
+	[CATEGORY:GOODS_TYPE]
+	[ITEM:TOOL:MAKING_FUEL_STRAW]
+	[PART_OF:FINISHED_GOODS_TYPE:TOOL]
+	[VANILLA_ITEM]
+
+[STOCKHOOK_ENTRY:STRAW_DRIED]
+	[LABEL:Dried straw bales]
+	[CATEGORY:GOODS_TYPE]
+	[ITEM:TOOL:MAKING_FUEL_STRAW_DRIED]
+	[PART_OF:FINISHED_GOODS_TYPE:TOOL]
+	[VANILLA_ITEM]
+
+THE KEYS. Making Fuel's internal key tools are never stored, and are named
+here so Stockhook's generated tool rows leave them out.
+
+[STOCKHOOK_ENTRY:DRAIN_KEY]
+	[NEVER]
+	[ITEM:TOOL:MAKING_FUEL_DRAIN_KEY]
+
+[STOCKHOOK_ENTRY:CREMATE_KEY]
+	[NEVER]
+	[ITEM:TOOL:MAKING_FUEL_CREMATE_KEY]
+
+[STOCKHOOK_ENTRY:ROT_KEY]
+	[NEVER]
+	[ITEM:TOOL:MAKING_FUEL_ROT_KEY]

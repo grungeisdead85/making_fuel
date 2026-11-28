@@ -1,0 +1,63 @@
+Stockhook definitions for Making Fuel's materials.
+Goes in Making Fuel's mod folder as stockhook/materials.txt.
+
+OUT OF THE STONE LISTS. These materials are IS_STONE only because, before
+Stockhook, that was the one way to make their items stockpile at all. So DF
+lists every one of them in every list that holds stone: the Stone group's
+own lists and each group's stone list (finished goods, furniture, blocks,
+ammo, weapons, armor). None of them is a stone.
+
+[STOCKHOOK_MOVE:ID:Label] takes each out of every stone list and shows it in
+each group's other materials list instead ("Dried dung" beside Wood and
+Bone in Finished goods). The setting behind the row is still DF's own, so
+DF files the items exactly as before; only where the row is drawn changes.
+In the Stone group, which has no other materials list, the rows are only
+hidden. The label is written here because some of these materials are
+named for their state alone ("fresh", "dried").
+
+Peat and dried peat move together: either both are stone or neither is
+(2026-11-02). Peat is dug as a boulder, and boulders are filed by the
+Stone group's lists, where its row is now hidden: a peat boulder follows
+the Stone group's own all and none, with no switch of its own there. It
+dries into dried peat, the peat tool in the dried peat material, which
+files in Finished goods like the rest.
+
+Bone meal's material is named "bone" so its meal reads "bone meal"; the
+label here keeps the row from reading as creature bone. Making Fuel already
+asks RM's window service to keep it out of every menu but Finished goods
+(making_fuel.lua, the named hide), so its moved rows outside Finished goods
+may be hidden by RM as well.
+
+Gall is Refinish Metal's material (REFINISH_CRUST_GALL), skimmed by Making
+Fuel's glass jobs. A world without it simply skips the line.
+
+[STOCKHOOK_MOVE:MAKING_FUEL_PAPER_BARK:Bark paper]
+[STOCKHOOK_MOVE:MAKING_FUEL_BONE_MEAL:Bone meal]
+[STOCKHOOK_MOVE:MAKING_FUEL_CHAR:Char]
+[STOCKHOOK_MOVE:MAKING_FUEL_COMPOST:Compost]
+[STOCKHOOK_MOVE:MAKING_FUEL_MASH_DRIED:Dried mash]
+[STOCKHOOK_MOVE:MAKING_FUEL_PEAT_DRIED:Dried peat]
+[STOCKHOOK_MOVE:MAKING_FUEL_DUNG_DRIED:Dried dung]
+[STOCKHOOK_MOVE:MAKING_FUEL_STRAW_DRIED:Dried straw]
+[STOCKHOOK_MOVE:MAKING_FUEL_DUNG:Dung]
+[STOCKHOOK_MOVE:MAKING_FUEL_MASH:Fresh mash]
+[STOCKHOOK_MOVE:MAKING_FUEL_DUNG_FROZEN:Frozen dung]
+[STOCKHOOK_MOVE:REFINISH_CRUST_GALL:Gall]
+[STOCKHOOK_MOVE:MAKING_FUEL_GLUE:Glue]
+[STOCKHOOK_MOVE:MAKING_FUEL_MANURE:Manure]
+[STOCKHOOK_MOVE:PEAT:Peat]
+[STOCKHOOK_MOVE:MAKING_FUEL_PITCH:Pitch]
+[STOCKHOOK_MOVE:MAKING_FUEL_STRAW:Straw]
+[STOCKHOOK_MOVE:MAKING_FUEL_PAPER_STRAW:Straw paper]
+[STOCKHOOK_MOVE:MAKING_FUEL_SOAP_TALLOW:Tallow soap]
+[STOCKHOOK_MOVE:MAKING_FUEL_SOAP_TAR:Tar soap]
+[STOCKHOOK_MOVE:MAKING_FUEL_PAPER_WOOD:Wood pulp paper]
+
+BINDERS. Every binder twin (MAKING_FUEL_BINDER_<clay>) is made only as the
+binder tool, so its stone, coin, furniture and other material entries
+decide nothing; RM hides its rows everywhere but Finished goods. Stockhook
+keeps those hidden entries matching their list, so a list's ALL no longer
+leaves its category grey. The * takes a binder of any clay, modded ones
+included.
+
+[STOCKHOOK_FREE:MAKING_FUEL_BINDER_*]

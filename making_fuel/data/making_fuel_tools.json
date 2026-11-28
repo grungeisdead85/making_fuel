@@ -1,0 +1,341 @@
+{
+    "module": {
+        "id": "MAKING_FUEL",
+        "prefix": "MAKING_FUEL_",
+        "requires": ["SAWDUST", "BARK", "HEAP", "CRUST"]
+    },
+    "tools": [
+        {
+            "key": "DRAIN_KEY",
+            "name": "key",
+            "name_plural": "keys",
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_byproducts.png:0:3:4",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_byproducts.png:0:3:4", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_byproducts.png:0:3:4", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_byproducts.png:0:3:4", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_byproducts.png:0:3:4", "fill": 7 }
+                }
+            },
+            "value": 1, "tile": 157,
+            "size": 30, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "CREMATE_KEY",
+            "name": "key",
+            "name_plural": "keys",
+            "value": 1, "tile": 157,
+            "size": 30, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "ROT_KEY",
+            "name": "key",
+            "name_plural": "keys",
+            "value": 1, "tile": 157,
+            "size": 30, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "KINDLING",
+            "name": "kindling",
+            "name_plural": "kindling",
+            "stack": true,
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_byproducts.png:1:0:4",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_byproducts.png:1:0:4", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_byproducts.png:1:0:4", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_byproducts.png:1:0:4", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_byproducts.png:1:0:4", "fill": 7 }
+                }
+            },
+            "value": 2, "tile": 61,
+            "size": 624, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "BRANCH",
+            "name": "branch",
+            "name_plural": "branches",
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_byproducts.png:0:0:4",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_byproducts.png:0:0:4", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_byproducts.png:0:0:4", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_byproducts.png:0:0:4", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_byproducts.png:0:0:4", "fill": 7 }
+                }
+            },
+            "value": 0, "tile": 61,
+            "size": 312, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "PILE",
+            "name": "pile",
+            "name_plural": "piles",
+            "stack": true,
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "PAGE:BOULDERS:1:15",
+                  "texpos_stone": { "source": "PAGE:BOULDERS:1:15", "fill": 7 },
+                  "texpos_wood":  { "source": "PAGE:BOULDERS:1:15", "fill": 7 },
+                  "texpos_metal": { "source": "PAGE:BOULDERS:1:15", "fill": 7 },
+                  "texpos_glass": { "source": "PAGE:BOULDERS:1:15", "fill": 7 }
+                }
+            },
+            "value": 1, "tile": 247,
+            "size": 75, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "PEAT",
+            "name": "peat",
+            "name_plural": "peat",
+            "stack": true,
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_sprite_art.png:1:0:4",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_sprite_art.png:1:0:4", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_sprite_art.png:1:0:4", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_sprite_art.png:1:0:4", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_sprite_art.png:1:0:4", "fill": 7 }
+                }
+            },
+            "value": 1, "tile": 42,
+            "size": 1250, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "STRAW",
+            "name": "bale",
+            "name_plural": "bales",
+            "stack": true,
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "PAGE:PLANT_CROPS:1:25",
+                  "texpos_stone": { "source": "PAGE:PLANT_CROPS:1:25", "fill": 7 },
+                  "texpos_wood":  { "source": "PAGE:PLANT_CROPS:1:25", "fill": 7 },
+                  "texpos_metal": { "source": "PAGE:PLANT_CROPS:1:25", "fill": 7 },
+                  "texpos_glass": { "source": "PAGE:PLANT_CROPS:1:25", "fill": 7 }
+                }
+            },
+            "value": 1, "tile": 61,
+            "size": 12600, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "MASH",
+            "name": "mash",
+            "name_plural": "mash",
+            "stack": true,
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "PAGE:ITEM_NATURE:1:0",
+                  "texpos_stone": { "source": "PAGE:ITEM_NATURE:1:0", "fill": 7 },
+                  "texpos_wood":  { "source": "PAGE:ITEM_NATURE:1:0", "fill": 7 },
+                  "texpos_metal": { "source": "PAGE:ITEM_NATURE:1:0", "fill": 7 },
+                  "texpos_glass": { "source": "PAGE:ITEM_NATURE:1:0", "fill": 7 }
+                }
+            },
+            "value": 1, "tile": 61,
+            "size": 9200, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "TINDER",
+            "name": "tinder",
+            "name_plural": "tinder",
+            "stack": true,
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_byproducts.png:2:3:4",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_byproducts.png:2:3:4", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_byproducts.png:2:3:4", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_byproducts.png:2:3:4", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_byproducts.png:2:3:4", "fill": 7 }
+                }
+            },
+            "value": 2, "tile": 250,
+            "size": 624, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "no_default_job": true
+            }
+        },
+        {
+            "key": "STRAW_DRIED",
+            "name": "bale",
+            "name_plural": "bales",
+            "stack": true,
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_plant_crops.png:1:25:12",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_plant_crops.png:1:25:12", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_plant_crops.png:1:25:12", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_plant_crops.png:1:25:12", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_plant_crops.png:1:25:12", "fill": 7 }
+                }
+            },
+            "value": 1, "tile": 61,
+            "size": 12600, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "TANK",
+            "name": "fuel tank",
+            "name_plural": "fuel tanks",
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_fuel_tank.png:0:0:1",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_fuel_tank.png:0:0:1", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_fuel_tank.png:0:0:1", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_fuel_tank.png:0:0:1", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_fuel_tank.png:0:0:1", "fill": 7 }
+                }
+            },
+            "value": 50, "tile": 147,
+            "size": 4000, "material_size": 6, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "metal_mat": true
+            }
+        },
+        {
+            "key": "BURNER",
+            "name": "fuel burner",
+            "name_plural": "fuel burners",
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_fuel_burner.png:0:0:1",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_fuel_burner.png:0:0:1", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_fuel_burner.png:0:0:1", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_fuel_burner.png:0:0:1", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_fuel_burner.png:0:0:1", "fill": 7 }
+                }
+            },
+            "value": 100, "tile": 15,
+            "size": 4000, "material_size": 9, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "metal_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "ATOMISER",
+            "name": "fuel atomiser",
+            "name_plural": "fuel atomisers",
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_fuel_atomiser.png:0:0:1",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_fuel_atomiser.png:0:0:1", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_fuel_atomiser.png:0:0:1", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_fuel_atomiser.png:0:0:1", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_fuel_atomiser.png:0:0:1", "fill": 7 }
+                }
+            },
+            "value": 50, "tile": 42,
+            "size": 1000, "material_size": 9, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "metal_mat": true, "no_default_job": true
+            }
+        },
+        {
+            "key": "BINDER",
+            "name": "binder",
+            "name_plural": "binder",
+            "tint": "binder",
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_byproducts.png:0:2:4",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_byproducts.png:0:2:4", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_byproducts.png:0:2:4", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_byproducts.png:0:2:4", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_byproducts.png:0:2:4", "fill": 7 }
+                }
+            },
+            "value": 1, "tile": 254,
+            "size": 500, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "no_default_job": true
+            }
+        },
+        {
+            "key": "CRYSTALS",
+            "name": "crystals",
+            "name_plural": "crystals",
+            "tint": "gems_11_0",
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "FILE:images/making_fuel_byproducts.png:2:1:4",
+                  "texpos_stone": { "source": "FILE:images/making_fuel_byproducts.png:2:1:4", "fill": 7 },
+                  "texpos_wood":  { "source": "FILE:images/making_fuel_byproducts.png:2:1:4", "fill": 7 },
+                  "texpos_metal": { "source": "FILE:images/making_fuel_byproducts.png:2:1:4", "fill": 7 },
+                  "texpos_glass": { "source": "FILE:images/making_fuel_byproducts.png:2:1:4", "fill": 7 }
+                }
+            },
+            "value": 1, "tile": 254,
+            "size": 250, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "no_default_job": true
+            }
+        },
+        {
+            "key": "MEAL",
+            "name": "meal",
+            "name_plural": "meal",
+            "stack": true,
+            "graphics": {
+                "fields": {
+                  "texpos_item":  "PAGE:ITEM_CONSTRUCTION:2:3",
+                  "texpos_stone": { "source": "PAGE:ITEM_CONSTRUCTION:2:3", "fill": 7 },
+                  "texpos_wood":  { "source": "PAGE:ITEM_CONSTRUCTION:2:3", "fill": 7 },
+                  "texpos_metal": { "source": "PAGE:ITEM_CONSTRUCTION:2:3", "fill": 7 },
+                  "texpos_glass": { "source": "PAGE:ITEM_CONSTRUCTION:2:3", "fill": 7 }
+                }
+            },
+            "value": 1, "tile": 250,
+            "size": 100, "material_size": 1, "capacity": 0,
+            "tool_use": [],
+            "flags": {
+                "hard_mat": true, "no_default_job": true
+            }
+        }
+    ]
+}
